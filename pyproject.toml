@@ -15,7 +15,7 @@ classifiers = [
 dependencies = [
     "fastapi>=0.136.1,<0.137.0",
     "httpx>=0.28.1,<0.29.0",
-    "pydantic>=2.13.0",
+    "pydantic>=2.13.4",
     "uvicorn[standard]>=0.47.0,<0.48.0",
     "websockets>=16.0",
 ]
